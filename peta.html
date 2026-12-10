@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Three Seals: Light of 742 — Strategy</title>
+  <meta name="description" content="Peta dan game strategi berbasis dunia The Three Seals: Light of 742: 45 provinsi, 135 kabupaten, 405 kecamatan, 1.215 desa, tiga kekaisaran, dan lima belas kerajaan.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23211d18'/%3E%3Ctext x='16' y='22' font-size='14' fill='%23b08a45' text-anchor='middle' font-family='Georgia, serif'%3ETH%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/strategy.css">
+</head>
+<body class="strategy">
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="index.html" aria-label="Kembali ke ensiklopedia">
+        <span class="brand-seal" aria-hidden="true">TM</span>
+        <span class="brand-text">
+          <strong>The Three Seals</strong>
+          <small>Light of 742 · Strategy</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi">
+        <a href="index.html">Ensiklopedia</a>
+        <a href="index.html#/sekte">Sekte</a>
+        <a href="index.html#/tokoh">Tokoh</a>
+        <a href="index.html#/jejak">Jejak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <div id="app">
+      <div class="boot">Memuat peta dan administrasi…</div>
+    </div>
+  </main>
+
+  <div id="event-modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="event-title">
+      <p class="kicker">Berkas tengah</p>
+      <h2 id="event-title">Peristiwa</h2>
+      <div id="event-body" class="scene-text"></div>
+      <div id="event-choices" class="choice-list"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/strategy.js"></script>
+  <script src="js/audio.js"></script>
+</body>
+</html>

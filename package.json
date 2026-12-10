@@ -1,0 +1,20 @@
+{
+  "name": "three-meterai-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Ensiklopedia dan game pendek berbasis dunia The Three Seals: Light of 742",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "parse": "python3 tools/parse_data.py",
+    "genassets": "python3 tools/gen_assets.py && python3 tools/gen_world_assets.py",
+    "build:html5": "python3 tools/build_single.py",
+    "verify:assets": "python3 tools/verify_assets.py",
+    "test": "node tools/smoke.js && node tools/smoke_strategy.js",
+    "test:browser": "node tools/test_browser.js",
+    "test:html5": "node tools/test_single.js"
+  },
+  "devDependencies": {
+    "jsdom": "^29.1.1",
+    "playwright-core": "^1.65.2"
+  }
+}
